@@ -82,14 +82,14 @@
       Harbor Clean
     </div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective date: November 25, 2026 · Last updated: December 11, 2026</div>
+    <div class="meta">Effective date: November 25, 2026 · Last updated: December 25, 2026</div>
   </div>
 </header>
 
 <main>
   <div class="wrap card">
     <div class="summary">
-      <strong>In short:</strong> Harbor Clean scans and edits files <em>on your device</em>. You decide which files to remove, change or share. We do not receive your files, file names or photo details. The app is free and shows ads from Google AdMob, uses Adjust to measure installs and ad revenue, and sends us usage events tied to a random installation ID and registers a token for optional notifications. We do not collect your name, email, contacts or photos, and we do not use the advertising ID for our own analytics. The optional network speed test connects to Cloudflare’s speed test servers only when you start it.
+      <strong>In short:</strong> Harbor Clean scans and edits files <em>on your device</em>. You decide which files to remove, change or share. We do not receive your files, file names or photo details. Ads help keep the app free. We use Google AdMob and TopOn, including TopOn ADX, to select and show ads. We use Adjust to measure installs and ad revenue. The app sends us usage events tied to a random installation ID and registers a token for optional notifications. We do not collect your name, email, contacts or photos, and we do not use the advertising ID for our own analytics. The optional network speed test connects to Cloudflare’s speed test servers only when you start it.
     </div>
 
     <h2>1. Who we are</h2>
@@ -181,31 +181,47 @@
 
     <h2>4. Information collected by advertising partners</h2>
     <p>
-      Harbor Clean is free and supported by ads. Ads are served by <strong>Google AdMob</strong>, Google’s mobile
-      advertising platform. Through AdMob, ads may also be provided by third-party ad networks and bidders that Google
-      works with. When an ad is requested or shown, Google and these partners may automatically collect information
-      such as:
+      Harbor Clean can request ads directly from <strong>Google AdMob</strong>. For ads that appear when
+      you open the app or move between screens, we may use <strong>TopOn</strong> to run an auction.
+      TopOn can invite AdMob and <strong>TopOn ADX</strong>, its advertising exchange, to bid for the same
+      ad space. AdMob and TopOn ADX may also work with other ad networks and buyers.
+    </p>
+    <p>
+      Before starting the TopOn SDK, Harbor Clean checks with Google’s User Messaging Platform whether
+      the app can request ads. Bidders may receive information about your device and the ad request to decide
+      whether to bid and how much to offer, even if no ad appears.
+    </p>
+    <p>
+      What TopOn, Google and their advertising partners collect and share depends on your settings,
+      the SDK version and the services involved. This may include the following information.
     </p>
     <ul>
-      <li>Your device’s advertising ID (Google Advertising ID)</li>
-      <li>IP address and approximate location derived from it (country or city level)</li>
-      <li>Device and app information: device model, operating system version, language, time zone, network type,
-        app version</li>
-      <li>Ad interaction data: which ads were shown, whether they were clicked, and related diagnostics</li>
+      <li>Your Google Advertising ID, when available, and your ad privacy choices, including a record
+        of your consent choices in the European Economic Area</li>
+      <li>Your IP address and the approximate location that partners can infer from it</li>
+      <li>Device details such as model, Android version, screen resolution, language, time zone, network type,
+        carrier, storage capacity and, where available to TopOn, sensor readings such as device motion</li>
+      <li>The app’s package name and version, the advertising SDK version, the time of the request and
+        the ad placement</li>
+      <li>Which ads you see or click, app interactions and diagnostic information such as crash reports</li>
     </ul>
     <p>
-      Partners use this information to deliver ads, limit how often you see the same ad, measure performance,
-      prevent fraud and, where permitted, show ads tailored to your interests. This collection is governed by each
-      partner’s own privacy policy, for example:
+      These partners use the information to select and deliver ads, limit how often you see them,
+      measure performance, detect fraud and troubleshoot errors. They may personalize ads where permitted
+      by law and your choices. Their privacy policies explain how they use, share and retain this information.
     </p>
     <ul>
-      <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+      <li>The <a href="https://www.toponad.net/en/privacy-policy" rel="noopener">TopOn Privacy Policy</a>
+        explains which TopOn company handles your data (TOPON PTE. LTD. or Ascent Pro Technology Limited).</li>
+      <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
       <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
       <li><a href="https://support.google.com/admob/answer/9012903" rel="noopener">Ad technology providers that may serve ads through AdMob</a></li>
     </ul>
     <p>
-      We do not receive information from these partners that identifies you personally. We may receive aggregated
-      reports (such as the number of ad impressions and revenue) that do not identify individual users.
+      When TopOn reports revenue for an ad, we may record the ad network, ad unit, placement, format,
+      request ID, amount and currency with the usage events described in Section 5. We may also send the
+      network, ad unit, placement, amount and currency to Adjust to measure ad revenue. Our partners
+      provide summary reports on ad views and revenue.
     </p>
 
     <h3>App usage and ad impressions (Google Analytics for Firebase)</h3>
@@ -237,9 +253,11 @@
 
     <h3>Your advertising choices</h3>
     <ul>
+      <li>When available, open <strong>Settings → Privacy settings</strong> in Harbor Clean to review or
+        change your ad consent choices.</li>
       <li>You can reset or delete your advertising ID, or opt out of personalized ads, in Android
         <strong>Settings → Privacy → Ads</strong> (the exact path may vary by device).</li>
-      <li>If you opt out, you will still see ads, but they will be less relevant to you.</li>
+      <li>If you opt out of personalized ads, you may still see ads.</li>
     </ul>
 
     <h2>5. Information we collect ourselves</h2>
@@ -254,7 +272,8 @@
       <li><strong>Usage events:</strong> which screens you open and which features you use (for example, that a scan
         finished, how many files were cleaned and how much space was freed, or the result of a speed test: ping, download
         and upload speed and network type), whether an ad opportunity was shown or
-        skipped, ad revenue reported by the ad SDK, the app version, Android version, device model, app language,
+        skipped, ad revenue and related details described in Section 4, the app version, Android version,
+        device brand and model, approximate memory and storage capacity ranges for ad diagnostics, app language,
         country setting and the campaign reported by Adjust.</li>
       <li><strong>File access and reminder events.</strong> Usage events can include the outcome of a file-access
         request, a standard folder category, the type of reminder checked or shown (such as high volume or a new
@@ -285,14 +304,15 @@
     <p>
       If you are located in the European Economic Area, the United Kingdom or Switzerland, we ask for your consent
       before our advertising partners use your data for personalized advertising, as required by the GDPR, the
-      ePrivacy Directive and Google’s EU User Consent Policy. You can change your choice at any time from the app’s
-      Settings. If you do not consent, you may still see non-personalized ads.
+      ePrivacy Directive and Google’s EU User Consent Policy. You can change your choice in
+      <strong>Settings → Privacy settings</strong> in Harbor Clean. If you do not consent, you may still see
+      non-personalized ads.
     </p>
     <p>
       Depending on where you live, you may have the right to access, correct, delete or restrict the processing of
       your personal data, to object to processing, to data portability, and to lodge a complaint with your local data
-      protection authority. Because we do not hold personal data about you on our own systems, most requests about ad
-      data should be directed to the relevant advertising partner; we are happy to help you with that.
+      protection authority. For questions or requests about data held by an advertising partner, you can
+      contact the partner through its privacy policy in Section 4 or contact us for help using Section 11.
     </p>
 
     <h2>7. Users in the United States</h2>
