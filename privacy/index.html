@@ -82,14 +82,14 @@
       Harbor Clean
     </div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Effective date: November 25, 2026 · Last updated: December 28, 2026</div>
+    <div class="meta">Effective date: November 25, 2026 · Last updated: December 29, 2026</div>
   </div>
 </header>
 
 <main>
   <div class="wrap card">
     <div class="summary">
-      <strong>In short:</strong> Harbor Clean scans and edits files <em>on your device</em>. You decide which files to remove, change or share. We do not receive your files, file names or photo details. Ads help keep the app free. We use Google AdMob and TopOn, including TopOn ADX, to select and show ads. Unity Ads may also serve ads between screens through TopOn. We use Adjust to measure installs and ad revenue. The app sends us usage events tied to a random installation ID and registers a token for optional notifications. We do not collect your name, email, contacts or photos, and we do not use the advertising ID for our own analytics. The optional network speed test connects to Cloudflare’s speed test servers only when you start it.
+      <strong>In short:</strong> Harbor Clean scans and edits files <em>on your device</em>. You decide which files to remove, change or share. We do not receive your files, file names or photo details. Ads help keep the app free. We use Google AdMob and TopOn, including TopOn ADX, to select and show ads. Through TopOn, Unity Ads may show full-screen ads between screens or as a backup when you open the app. We use Adjust to measure installs and ad revenue. The app sends us usage events tied to a random installation ID and registers a token for optional notifications. We do not collect your name, email, contacts or photos, and we do not use the advertising ID for our own analytics. The optional network speed test connects to Cloudflare’s speed test servers only when you start it.
     </div>
 
     <h2>1. Who we are</h2>
@@ -185,8 +185,12 @@
       you open the app or move between screens, we may use <strong>TopOn</strong> to run an auction.
       TopOn can invite AdMob and <strong>TopOn ADX</strong>, its advertising exchange, to bid for the same
       ad space. AdMob and TopOn ADX may also work with other ad networks and buyers.
-      TopOn may also invite <strong>Unity Ads</strong> to bid, but only for interstitial ads
-      (full-screen ads shown between screens).
+      TopOn may also invite <strong>Unity Ads</strong> to bid for full-screen ads shown between screens.
+    </p>
+    <p>
+      When you open Harbor Clean, the app may ask TopOn to preload a full-screen ad from Unity Ads
+      while it requests an ad from AdMob. Harbor Clean shows the Unity ad as a backup only if AdMob
+      reports that no ad is available. Unity may receive the request even if you never see its ad.
     </p>
     <p>
       Before starting the TopOn SDK, Harbor Clean checks with Google’s User Messaging Platform whether
@@ -317,6 +321,13 @@
       ePrivacy Directive and Google’s EU User Consent Policy. You can change your choice in
       <strong>Settings → Privacy settings</strong> in Harbor Clean. If you do not consent, you may still see
       non-personalized ads.
+    </p>
+    <p>
+      Starting with version 2.2.10, Harbor Clean discards preloaded full-screen ads when it detects
+      that you have withdrawn consent for Google, TopOn or Unity Ads. It also discards the results
+      of full-screen ad requests that were still in progress. The same applies if you withdraw consent
+      to store or access information on your device, create a profile for personalized ads, select
+      personalized ads or measure ad performance.
     </p>
     <p>
       Depending on where you live, you may have the right to access, correct, delete or restrict the processing of
